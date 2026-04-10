@@ -1,0 +1,12 @@
+path: .
+
+train: obj_train_data
+val : obj_train_data
+
+names:
+  0: red_signal
+  1: traffic_light
+  2: car
+  3: twowheeler
+  4: fourwheeler
+  5: pedestrian
